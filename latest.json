@@ -1,0 +1,9 @@
+{
+  "version": "1.1.0",
+  "url": "https://github.com/Tunaa-11342/uap-releases/releases/download/v1.1.0/UAP-1.1.0.exe",
+  "sha256": "d2689371615d0c2b3324cf8e4ac0c0b2fab86b09e114f692b89099c33d0e010b",
+  "size": 48166023,
+  "notes": "Key bản quyền rút ngắn (28 ký tự), dùng thử tự động 1 ngày khi cài lần đầu, tự kiểm tra và cài cập nhật trong app, làm rối mã trước khi đóng gói.",
+  "published": "2026-12-13",
+  "sig": "gIsKNuGaHzc+jw1JCeBEUtfXmp97gIIb8bHdZ29bzD7dMCPj4y08tWTcCb0sCMabBjcUdP4kjnoH+fvUsUFUIA=="
+}
