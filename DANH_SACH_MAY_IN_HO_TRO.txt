@@ -1,0 +1,102 @@
+﻿UAP - UNIVERSAL ARM64 PRINTER
+DANH SÁCH MÁY IN ĐƯỢC HỖ TRỢ  /  SUPPORTED PRINTERS
+========================================================================
+
+UAP giúp máy in đời cũ in được trên Windows 11 ARM64 (laptop Snapdragon X,
+Surface Laptop 13"...) mà không cần driver ARM64 của hãng.
+
+CÁCH TRA NHANH: nhấn Ctrl+F, gõ số model của máy in (ví dụ 2900, 1020, 7055).
+Tên model nằm ở mặt trước hoặc nhãn dán phía sau máy in.
+
+Tổng cộng: 57 dòng máy in/nhóm máy in. Một dòng có dấu "/" là các model dùng chung một cách in.
+
+------------------------------------------------------------------------
+CANON (DÒNG LBP, IN QUA USB)  (5)
+------------------------------------------------------------------------
+  - Canon LBP2900                                USB
+  - Canon LBP3000                                USB
+  - Canon LBP3010/LBP3018/LBP3050                USB
+  - Canon LBP3100/LBP3108/LBP3150                USB
+  - Canon LBP6000/LBP6018                        USB
+
+------------------------------------------------------------------------
+BROTHER (IN QUA USB HOẶC MẠNG LAN/WIFI)  (34)
+------------------------------------------------------------------------
+  - Brother DCP-1510                             USB + mạng
+  - Brother DCP-1600                             USB + mạng
+  - Brother DCP-7030                             USB + mạng
+  - Brother DCP-7040                             USB + mạng
+  - Brother DCP-7055                             USB + mạng
+  - Brother DCP-7055W                            USB + mạng
+  - Brother DCP-7060D                            USB + mạng
+  - Brother DCP-7065DN                           USB + mạng
+  - Brother DCP-7080                             USB + mạng
+  - Brother DCP-7080D                            USB + mạng
+  - Brother DCP-L2500D                           USB + mạng
+  - Brother DCP-L2520D                           USB + mạng
+  - Brother DCP-L2520DW                          USB + mạng
+  - Brother DCP-L2540DW                          USB + mạng
+  - Brother HL-1110                              USB + mạng
+  - Brother HL-1200                              USB + mạng
+  - Brother HL-2030                              USB + mạng
+  - Brother HL-2140                              USB + mạng
+  - Brother HL-2220                              USB + mạng
+  - Brother HL-2270DW                            USB + mạng
+  - Brother HL-5030                              USB + mạng
+  - Brother HL-L2300D                            USB + mạng
+  - Brother HL-L2320D                            USB + mạng
+  - Brother HL-L2340D                            USB + mạng
+  - Brother HL-L2360D                            USB + mạng
+  - Brother HL-L2375DW                           USB + mạng
+  - Brother HL-L2390DW                           USB + mạng
+  - Brother MFC-1910W                            USB + mạng
+  - Brother MFC-7240                             USB + mạng
+  - Brother MFC-7360N                            USB + mạng
+  - Brother MFC-7365DN                           USB + mạng
+  - Brother MFC-7420                             USB + mạng
+  - Brother MFC-7460DN                           USB + mạng
+  - Brother MFC-L2710DW                          USB + mạng
+
+------------------------------------------------------------------------
+HP LASERJET  (16)
+------------------------------------------------------------------------
+  - HP LaserJet 1018                             USB
+  - HP LaserJet 1020                             USB
+  - HP LaserJet 1022                             USB
+  - HP LaserJet M1005 MFP                        USB
+  - HP LaserJet M1120 MFP                        USB
+  - HP LaserJet M1319 MFP                        USB
+  - HP LaserJet P1005                            USB
+  - HP LaserJet P1006                            USB
+  - HP LaserJet P1007                            USB
+  - HP LaserJet P1008                            USB
+  - HP LaserJet Pro P1102                        USB
+  - HP LaserJet Pro P1102w                       USB + mạng
+  - HP LaserJet P1505                            USB
+  - HP LaserJet Pro P1566                        USB
+  - HP LaserJet Pro P1606dn                      USB + mạng
+  - HP LaserJet P2035                            USB + mạng
+
+------------------------------------------------------------------------
+MÁY IN KHÁC DÙNG NGÔN NGỮ IN PHỔ THÔNG (PCL / POSTSCRIPT)  (2)
+------------------------------------------------------------------------
+  - PCL 5 printer                                USB + mạng
+  - PostScript printer                           USB + mạng
+
+========================================================================
+CHƯA HỖ TRỢ / NOT SUPPORTED
+========================================================================
+  - Máy in phun màu (Canon PIXMA, HP DeskJet, Epson, Brother phun mực)
+  - Máy in chỉ nói PCL XL (PCL 6) thuần, không có PCL 5 hoặc PostScript
+  - Samsung/Xerox SPL, Ricoh/Lanier DDST, Kyocera host-based, Lexmark LXK
+  - In hai mặt tự động (duplex)
+  - Quét (scan), fax, xem mức mực/toner
+
+KHÔNG THẤY MÁY CỦA BẠN?
+  - Cắm máy in vào laptop qua USB, mở UAP: nếu máy nằm trong danh sách trên,
+    UAP tự nhận và tạo hàng in.
+  - Máy chưa có trong danh sách: liên hệ tunapham0405@gmail.com kèm tên model,
+    để được kiểm tra khả năng hỗ trợ ở bản cập nhật sau.
+
+Danh sách này thay đổi theo từng bản UAP. UAP tự kiểm tra và cài bản mới.
+(c) 2026 Tuna Vu.

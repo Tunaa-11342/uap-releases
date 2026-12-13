@@ -16,6 +16,12 @@ Chạy file `.exe`, đồng ý khi Windows hỏi quyền quản trị. Cắm má
 
 Run the `.exe` and allow it when Windows asks for administrator rights. Plug in the printer over USB — UAP detects it and creates the print queue automatically. A first-time install needs a licence key; UAP shows a key entry screen on first launch.
 
+## Máy in hỗ trợ / Supported printers
+
+Xem [danh sách máy in được hỗ trợ](DANH_SACH_MAY_IN_HO_TRO.txt) (Canon LBP, Brother, HP LaserJet và máy PCL/PostScript). Nhấn Ctrl+F và gõ số model để tra nhanh.
+
+See the [list of supported printers](DANH_SACH_MAY_IN_HO_TRO.txt) (Canon LBP, Brother, HP LaserJet, and generic PCL/PostScript). Press Ctrl+F and type your model number.
+
 ## Giá / Pricing
 
 299.000đ/năm cho 1 máy. Liên hệ mua key: **tunapham0405@gmail.com**
