@@ -1,9 +1,9 @@
 {
-  "version": "1.2.0",
-  "url": "https://github.com/Tunaa-11342/uap-releases/releases/download/v1.2.0/UAP-1.2.0.exe",
-  "sha256": "d31dd06f726c3719dd5b12af8cf8e832a231ae4de541903eb8e7c217ab40fce3",
-  "size": 48169537,
-  "notes": "Sửa hạn key từ xa: máy khách tự cập nhật ngày hết hạn, khoá key đã bán qua danh sách ký số.",
-  "published": "2026-12-13",
-  "sig": "th+fZuBNmBG845L2V97e4WHDDJR5bRUyr44gJeH5IHGYw9ui6NEK+BrB8x7xlJ4TzUO8sMWOuFsLqheK6Hi1mg=="
+  "version": "1.3.0",
+  "url": "https://github.com/Tunaa-11342/uap-releases/releases/download/v1.3.0/UAP-1.3.0.exe",
+  "sha256": "d2af84665d2ec814968f5cb1f8b9ed209dbe42b1644728080e63bd048e5f73ff",
+  "size": 48265116,
+  "notes": "Bảo vệ bản quyền mạnh hơn: thuật toán nén máy in chuyển sang mã máy native. Sửa lỗi HP: máy in không bị treo giữa job khi một trang không in được.",
+  "published": "2026-12-14",
+  "sig": "clyN7haOmcSHyNNOGXzwieU4WeXBBsejgJ9VjseTylwR+pRqKDvZKq/pz/BrG8+kBk5VxbmfFt+ci2zvVoPLPg=="
 }
