@@ -1,10 +1,10 @@
 {
-  "version": "1.5.1",
-  "url": "https://github.com/Tunaa-11342/uap-releases/releases/download/v1.5.1/UAP-1.5.1.exe",
-  "sha256": "39fc5340345a28c470cb6dbdd8e614c5f7b67d37b7e218d4907218157fd2685a",
-  "size": 48266817,
-  "notes": "Rút USB thì Windows và Word báo máy in Offline thay vì vẫn hiện sẵn sàng; cắm lại thì tự hết Offline.",
+  "version": "1.5.2",
+  "url": "https://github.com/Tunaa-11342/uap-releases/releases/download/v1.5.2/UAP-1.5.2.exe",
+  "sha256": "561a7a47a25cfc46040e2d93f2267969c654d818ac632b430fe09cf65bfd95f0",
+  "size": 48268004,
+  "notes": "Rút USB thì hàng đợi máy in tự chuyển Offline trong Windows và Word; cắm lại thì tự hết Offline và các lệnh in đang giữ sẽ in tiếp.",
   "published": "2026-12-15",
-  "sig": "l1tUWcFwhoYoOt2WR5ZmWa4KRmi0KqY0CMhgxX7X+vkYeW3OHrfOPQGfy9SfzXjHJf9DRv//OkIV33Kv2P1ufA==",
+  "sig": "DR7Xb7Fxm9y4Tm6EKFCxUGq3EMiQ7yvMSWWx8BRUMFfveHM+mQb0d0bhRmBCAJkjQ8WT2UqYtJ6OrV1GwzsVtg==",
   "minVersion": ""
 }
