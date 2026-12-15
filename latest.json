@@ -1,10 +1,10 @@
 {
-  "version": "1.4.0",
-  "url": "https://github.com/Tunaa-11342/uap-releases/releases/download/v1.4.0/UAP-1.4.0.exe",
-  "sha256": "acbe8d5f0eac2bbc1d80bd387ec65a8665f9d9ddae10ff1c3be657f1d1ced073",
-  "size": 48265643,
-  "notes": "Bản quyền vĩnh viễn: mỗi key dùng mãi trên đúng 1 máy, không cần gia hạn. Thông báo bản quyền gọn hơn, có nút liên hệ Zalo.",
+  "version": "1.5.0",
+  "url": "https://github.com/Tunaa-11342/uap-releases/releases/download/v1.5.0/UAP-1.5.0.exe",
+  "sha256": "7dfd7c8cd1b9c9d1c9fce6e2794d1f619406ab50db5105704fe19ad77398f9c6",
+  "size": 48266788,
+  "notes": "Sửa lỗi bản 1.4.0 không khởi động được. Thêm bản Windows x64 và hỗ trợ in màu cho máy PCL 5c (thử nghiệm). Bản quyền vĩnh viễn gắn với một máy.",
   "published": "2026-12-15",
-  "sig": "ru6Dsy0SUNuFfx3ApNNcKqkynfyKhG3DzUjx/YplCR5vOzufpYbMu1PWgcBsJAhdsvxgqSbBqIg2rCm8IfADRA==",
+  "sig": "2bvt9TDc5yLldDcDB6c+KI0XDTSjkpDsvVfTyElgm2ZoytynqwtXi4naEHjnko/qsXNlLivWnMOag5rScaEUrA==",
   "minVersion": ""
 }
