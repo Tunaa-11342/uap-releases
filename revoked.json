@@ -1,8 +1,9 @@
 {
   "serials": [],
-  "published": "2026-12-13",
-  "sig": "VERowCRC8p5BhJswjNQEk0VqJO8UJ7No9NxkdHkNRDvkWwhrKEIMTIkrtULIXzkJ\u002B\u002BG1QTynGM7MA6OEvFM4dw==",
+  "published": "2026-12-14",
+  "sig": "YDN\u002BeVvrrrhftM/TGT\u002Bul4Cw8eavqePTHO\u002Bs80z6zdMaD6atPg7s5HYt8r8iY9AJWMQ0WYQufqOac77BtdOPZQ==",
   "expiries": [
-    "1003=2027-12-01"
+    "1003=2026-12-16",
+    "1004=2027-12-31"
   ]
 }
