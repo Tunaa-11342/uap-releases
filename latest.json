@@ -1,10 +1,10 @@
 {
-  "version": "1.5.0",
-  "url": "https://github.com/Tunaa-11342/uap-releases/releases/download/v1.5.0/UAP-1.5.0.exe",
-  "sha256": "7dfd7c8cd1b9c9d1c9fce6e2794d1f619406ab50db5105704fe19ad77398f9c6",
-  "size": 48266788,
-  "notes": "Sửa lỗi bản 1.4.0 không khởi động được. Thêm bản Windows x64 và hỗ trợ in màu cho máy PCL 5c (thử nghiệm). Bản quyền vĩnh viễn gắn với một máy.",
+  "version": "1.5.1",
+  "url": "https://github.com/Tunaa-11342/uap-releases/releases/download/v1.5.1/UAP-1.5.1.exe",
+  "sha256": "39fc5340345a28c470cb6dbdd8e614c5f7b67d37b7e218d4907218157fd2685a",
+  "size": 48266817,
+  "notes": "Rút USB thì Windows và Word báo máy in Offline thay vì vẫn hiện sẵn sàng; cắm lại thì tự hết Offline.",
   "published": "2026-12-15",
-  "sig": "2bvt9TDc5yLldDcDB6c+KI0XDTSjkpDsvVfTyElgm2ZoytynqwtXi4naEHjnko/qsXNlLivWnMOag5rScaEUrA==",
+  "sig": "l1tUWcFwhoYoOt2WR5ZmWa4KRmi0KqY0CMhgxX7X+vkYeW3OHrfOPQGfy9SfzXjHJf9DRv//OkIV33Kv2P1ufA==",
   "minVersion": ""
 }
