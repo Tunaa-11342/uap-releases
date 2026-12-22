@@ -1,10 +1,10 @@
 {
-  "version": "1.6.0",
-  "url": "https://github.com/Tunaa-11342/uap-releases/releases/download/v1.6.0/UAP-1.6.0.exe",
-  "sha256": "b327f66f17d9bf729906eeda86840a51472dbc10aaa1190edb863f33a535c27e",
-  "size": 48289322,
-  "notes": "Tìm máy in mạng: UAP tự quét mạng nội bộ và liệt kê máy in để bấm Thêm. Máy in văn phòng không trả lời PJL (như Sharp) giờ được nhận tên qua IPP hoặc SNMP; nếu máy vẫn không cho biết tên thì chọn model từ danh sách.",
+  "version": "1.6.1",
+  "url": "https://github.com/Tunaa-11342/uap-releases/releases/download/v1.6.1/UAP-1.6.1.exe",
+  "sha256": "0deff7d56df24c23c2dc27406bc0c9ab56f637d8c7ab457e8b98e3571140e4f0",
+  "size": 48290301,
+  "notes": "Máy in không tạo được trong Windows giờ hiện rõ lý do và UAP tự thử lại, thay vì đứng mãi ở dòng Đang tạo máy in.",
   "published": "2026-12-22",
-  "sig": "+uI1Lu9CVhNInA0n4P9pn/G54B5ZmV5aDe5IqLW092FmZ5MA4zOtl1s3LFvpPGcsqeDU7AfUiIqeQd62WoL0cQ==",
+  "sig": "wIWypAn2EJLQrCAG0N7NSD45uZoA1YDWV+F56wqMgK4eLfVEKxm1eMMydOen8QE6HxHznDpoaJZYThbO4Y/G6Q==",
   "minVersion": ""
 }
