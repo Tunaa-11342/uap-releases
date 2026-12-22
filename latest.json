@@ -1,10 +1,10 @@
 {
-  "version": "1.5.2",
-  "url": "https://github.com/Tunaa-11342/uap-releases/releases/download/v1.5.2/UAP-1.5.2.exe",
-  "sha256": "561a7a47a25cfc46040e2d93f2267969c654d818ac632b430fe09cf65bfd95f0",
-  "size": 48268004,
-  "notes": "Rút USB thì hàng đợi máy in tự chuyển Offline trong Windows và Word; cắm lại thì tự hết Offline và các lệnh in đang giữ sẽ in tiếp.",
-  "published": "2026-12-15",
-  "sig": "DR7Xb7Fxm9y4Tm6EKFCxUGq3EMiQ7yvMSWWx8BRUMFfveHM+mQb0d0bhRmBCAJkjQ8WT2UqYtJ6OrV1GwzsVtg==",
+  "version": "1.5.3",
+  "url": "https://github.com/Tunaa-11342/uap-releases/releases/download/v1.5.3/UAP-1.5.3.exe",
+  "sha256": "992c0e7034bf9adbb148247bb3f0e26093e54b27d5bc0cf0502d606107b782b1",
+  "size": 48268632,
+  "notes": "Thêm hồ sơ máy in Sharp MX-3550V và Sharp BP-50C26 (máy in màu A3, thử nghiệm, chưa in thử trên máy thật). Hai máy này chỉ in, không có scan hay fax.",
+  "published": "2026-12-22",
+  "sig": "8kShL2vyssJV7DsrMB6yRUcRRCCThqbc5hA3spFXZToXFt+zel8uvXieVDS+tMdHqBmS5GyfFEyLyaTKF2xNxw==",
   "minVersion": ""
 }
