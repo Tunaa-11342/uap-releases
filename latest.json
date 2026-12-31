@@ -1,10 +1,10 @@
 {
-  "version": "1.6.1",
-  "url": "https://github.com/Tunaa-11342/uap-releases/releases/download/v1.6.1/UAP-1.6.1.exe",
-  "sha256": "0deff7d56df24c23c2dc27406bc0c9ab56f637d8c7ab457e8b98e3571140e4f0",
-  "size": 48290301,
-  "notes": "Máy in không tạo được trong Windows giờ hiện rõ lý do và UAP tự thử lại, thay vì đứng mãi ở dòng Đang tạo máy in.",
-  "published": "2026-12-22",
-  "sig": "wIWypAn2EJLQrCAG0N7NSD45uZoA1YDWV+F56wqMgK4eLfVEKxm1eMMydOen8QE6HxHznDpoaJZYThbO4Y/G6Q==",
-  "minVersion": ""
+  "version": "1.7.0",
+  "url": "https://github.com/Tunaa-11342/uap-releases/releases/download/v1.7.0/UAP-1.7.0.exe",
+  "sha256": "6730824c45ca3b523ecb91f406f799fb78ded448cd4eaee4b76db77592d752c8",
+  "size": 48293021,
+  "notes": "Chống dùng key lậu: UAP xác nhận key với danh sách key đã bán (ký riêng, không nằm trong app), chặn key tự chế kể cả ở bản cũ. Bắt buộc cập nhật. Giữ nguyên mọi tính năng in.",
+  "published": "2026-12-31",
+  "sig": "ffpASzsyegE69MU37+PEZ6GlvI/C4kxj+MwN170+zB9h9Xcyugj7VSfBcychrWfXbA0ixUK2JhUU7x1Ao1I9Ww==",
+  "minVersion": "1.7.0"
 }
