@@ -1,10 +1,10 @@
 {
-  "version": "1.7.0",
-  "url": "https://github.com/Tunaa-11342/uap-releases/releases/download/v1.7.0/UAP-1.7.0.exe",
-  "sha256": "6730824c45ca3b523ecb91f406f799fb78ded448cd4eaee4b76db77592d752c8",
-  "size": 48293021,
-  "notes": "Chống dùng key lậu: UAP xác nhận key với danh sách key đã bán (ký riêng, không nằm trong app), chặn key tự chế kể cả ở bản cũ. Bắt buộc cập nhật. Giữ nguyên mọi tính năng in.",
+  "version": "1.8.0",
+  "url": "https://github.com/Tunaa-11342/uap-releases/releases/download/v1.8.0/UAP-1.8.0.exe",
+  "sha256": "a6ca1d9264d604abe819edfed8fe365a629b49b67e3cbdca1eace5eeb7006885",
+  "size": 48320559,
+  "notes": "UAP tự cập nhật ngầm khi máy rảnh, kể cả khi bạn không mở cửa sổ. Giữ nguyên mọi tính năng in.",
   "published": "2026-12-31",
-  "sig": "ffpASzsyegE69MU37+PEZ6GlvI/C4kxj+MwN170+zB9h9Xcyugj7VSfBcychrWfXbA0ixUK2JhUU7x1Ao1I9Ww==",
+  "sig": "oOVi3UCcOniXdcrhbjdnSYNvLcwNqikKSPx/8IEODTHN3zhtjI2iExtOr/xYfshBffCHoPRiAwJMAT+3Xyb5rQ==",
   "minVersion": "1.7.0"
 }
